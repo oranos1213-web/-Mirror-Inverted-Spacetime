@@ -1,0 +1,59 @@
+# Dimensional Decoupling and the Mirror-Inverted Spacetime Topology
+
+**Author:** Mohamed Talal Kadri (محمد طلال قادري)  
+**Title:** Philosophical Researcher in Logic & Foundations of Physics  
+**Date:** July 12, 2026  
+**Status:** Open-Space Theoretical Hypothesis / Conceptual Framework  
+
+---
+
+## Abstract
+This paper introduces a novel logical-structural hypothesis regarding cosmic expansion and cosmological constants. We propose that cosmic expansion is not a physical stretching of space, but rather a process of **Dimensional Decoupling**. Under this framework, at the deep, ancient boundaries of the observable universe, the 3 spatial dimensions unbind from the flow of time. This decoupling breaks standard relativistic symmetry, establishing that we inhabit a dynamic "living future," while the deep universe exists in a structurally frozen "structural past." Furthermore, utilizing digital reductionism, we demonstrate that major cosmological parameters mathematically converge to a structural axis of absolute unity (= 1), revealing a self-consistent, mirror-inverted cosmic geometry.
+
+---
+
+## Core Hypotheses
+
+### 1. The Phenomenon of Dimensional Decoupling
+Standard General Relativity assumes spacetime is a continuous 4D fabric. We challenge this boundary condition at cosmological scales. We hypothesize that:
+* Cosmic expansion represents the escaping momentum of the 3 spatial dimensions.
+* As space expands towards infinity, the temporal dimension abandons these spatial coordinates.
+* Consequently, light from the deep universe is not merely delayed by distance, but trapped within a structural decoupling zone. This explains why we perceive their past, while from their topological coordinate, they geometrically look outwards toward our position as the "absolute future."
+
+### 2. The Mirror-Inverted Duality of Higher Dimensions
+Relating to String Theory's 26 bosonic dimensions, we propose that the hidden dimensions are not distinct external entities, but rather mirror inversions of our experienced 4D spacetime:
+* Spatial length in our macroscopic reality operates as width within the micro-compactified manifold.
+* Time "leaks" inversely through these hidden states, acting as a geometric counter-weight that maintains global systemic equilibrium.
+
+### 3. Structural Numerical Consistency (The Axis of Unity)
+Through systematic structural reduction (summing individual digits of fundamental cosmological constants until a single digit is reached), the framework demonstrates an underlying numerical harmony where all core metrics converge to **1** (The Singularity of Origin):
+
+1. **Matter-Time Duality Matrix:**  
+   $$\text{Age of Universe (13.8)} - \text{Fine-Structure Constant (1.37)} = 12.43$$  
+   $$\rightarrow 1+2 = 3 \quad \text{and} \quad 4+3 = 7$$  
+   $$\rightarrow 3+7 = 10 \rightarrow 1+0 = \mathbf{1}$$
+
+2. **Spatial Expansion Scale:**  
+   $$\text{Observable Universe Radius} = 46 \text{ Billion Light Years}$$  
+   $$\rightarrow 4+6 = 10 \rightarrow 1+0 = \mathbf{1}$$
+
+3. **Universal Gravitational Constraint:**  
+   $$G = 6.67 \rightarrow 6+6+7 = 19 \rightarrow 1+9 = 10 \rightarrow 1+0 = \mathbf{1}$$
+
+4. **Dimensional Inversion Delta:**  
+   The boundary differential between subsequent continuous string dimensions ($26-25=1$ and $25-24=1$) acts as the unifying membrane ($= \mathbf{1}$). Moreover:  
+   $$26+25+24 = 75 \rightarrow 7+5 = 12 \rightarrow 1+2 = \mathbf{3} \text{ (Our 3 Visible Spatial Dimensions)}$$  
+   Adding the temporal membrane ($+1$) perfectly yields our $4\text{D}$ spacetime manifold.
+
+---
+
+## Visualizing the Model: The Mirror Torus
+To illustrate this hypothesis, the universe is modeled as a dynamic **Torus (Donut shape)**. The outer expanding surface represents our macroscopic 4D spacetime moving into the future, while the inner vortex represents the compactified, mirror-inverted dimensions where time leaks backward to converge at the central axis of unity ($= 1$).
+
+### How to Run the 3D Dynamic Visualizer
+To view the live, moving 3D Torus model that illustrates the mirror inversion of dimensions, ensure you have Python installed with `numpy` and `matplotlib`, then execute the `main.py` file included in this repository:
+
+```bash
+pip install numpy matplotlib
+python main.py
+```
